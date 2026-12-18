@@ -1,0 +1,6 @@
+﻿{
+    "name":  "mimikatz",
+    "maintainer":  "gentilkiwi",
+    "git_repo":  "https://github.com/gentilkiwi/mimikatz.git",
+    "commit":  "7663c7cad24c964beb4e6601b7559388ac65edd4"
+}
